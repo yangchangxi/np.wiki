@@ -1,5 +1,5 @@
-`# Next管理平台需求文档
-`PRD of Next Platform`
+# Next管理平台需求文档
+`更新时间：2016/4/20`
 
 ***
 test
