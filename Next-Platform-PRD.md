@@ -18,7 +18,7 @@
 
 默认勾选`我已阅读并同意飕飕Wi-FI“服务条款”和相关法律规定`
 
-![注册页面](/signin.jpg)
+![注册页面](/http://yangchangxi.github.io/np/images/workflow/u9373.png)
 ## 推广
 推广功能分流量主跟广告主两个角色，角色定义：
 广告主
