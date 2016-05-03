@@ -193,7 +193,7 @@
 
 8.价格：投放广告产生的费用。
 
-![广告主广告管理](http://yangchangxi.github.io/np/images/wiki/sponsor-ads-manage.png)
+![广告主广告管理](http://yangchangxi.github.io/np/images/wiki/g-00.png)
 
 9.编辑：点击编辑按钮可对对应广告进行编辑操作，已经投放和投放结束的广告无此功能，审核通过待投放的广告在距投前两天之后，无此功能。
 
@@ -201,7 +201,7 @@
 
 10.查看详情：点击查看想起按钮，可查看对应广告的投放详细信息。
 
-![查看详情](http://yangchangxi.github.io/np/images/wiki/sponsor-adsdetail.png)
+![查看详情](http://yangchangxi.github.io/np/images/wiki/g-0.png)
 
 11.广告的类型有四种分别为全屏广告、Banner广告、插屏广告以及焦点图广告，点击添加广告按钮，添加对应广告。
 
