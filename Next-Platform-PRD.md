@@ -62,6 +62,10 @@
 
 >  ```
 
+* 权重值小的广告优先展示。
+
+![流量主广告权重说明页面](http://yangchangxi.github.io/np/images/wiki/g-5.png)
+
 > **广告定义**
 
 >  广告分`默认广告`跟`推广广告`两种
@@ -318,10 +322,6 @@
 * 查看详情：查看对应广告的详细信息
 
 ![流量主广告管理页面](http://yangchangxi.github.io/np/images/wiki/g-1.png)
-
-* 权重值小的广告优先展示，以固定
-
-![流量主广告权重说明页面](http://yangchangxi.github.io/np/images/wiki/g-5.png)
 
 5.添加广告：添加默认广告资源，支持自建广告及第三方广告代码，添加默认广告，填写相关字段。
 
